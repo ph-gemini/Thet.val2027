@@ -3,17 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2027 Night Sky</title>
+  <title>2027 Night Sky — Val</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
       width: 100%; height: 100%; overflow: hidden;
       background: radial-gradient(circle at 65% 22%, #1d2547 0%, #0d1226 48%, #060812 100%);
-      cursor: pointer;
+      cursor: pointer; font-family: system-ui, -apple-system, sans-serif;
     }
     #fireworks { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
     .scene-wrap { position: fixed; inset: 0; display: flex; align-items: flex-end; justify-content: center; z-index: 2; pointer-events: none; }
     svg.scene { width: 100%; height: 100%; max-width: 1200px; display: block; }
+    .msg-overlay {
+      position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%);
+      width: min(92vw, 760px); z-index: 3; pointer-events: none; text-align: center;
+      color: rgba(255, 245, 232, 0.92); font-size: clamp(0.84rem, 1.9vw, 1.02rem);
+      line-height: 1.65; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+      background: linear-gradient(180deg, rgba(6, 8, 18, 0), rgba(6, 8, 18, 0.52) 45%, rgba(6, 8, 18, 0.72));
+      padding: 10px 14px 6px; border-radius: 14px;
+    }
     .moon-glow { animation: moonPulse 6s ease-in-out infinite; transform-origin: 960px 140px; }
     @keyframes moonPulse { 0%, 100% { opacity: 0.85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
     .lamp-glow { animation: lampPulse 4.5s ease-in-out infinite; }
@@ -98,7 +106,7 @@
           <path d="M506 342 Q492 364 486 392 Q496 368 514 348 Z" fill="#eef1f8" />
         </g>
       </g>
-            <g class="girl-group">
+      <g class="girl-group">
         <path class="wing-l" d="M622 456 Q586 426 576 456 Q592 454 596 472 Q608 462 618 474 Z" fill="#2c0f1d" />
         <path class="wing-r" d="M678 456 Q714 426 724 456 Q708 454 704 472 Q692 462 682 474 Z" fill="#2c0f1d" />
         <rect x="630" y="534" width="18" height="64" rx="8" fill="#f9e2dc" /><rect x="658" y="534" width="18" height="64" rx="8" fill="#f2d6d0" />
@@ -122,7 +130,7 @@
             <circle cx="621" cy="408" r="1.4" fill="#2b1724" />
             <ellipse cx="670" cy="396" rx="9" ry="9.5" fill="#24152a" /><ellipse cx="670" cy="397" rx="5.5" ry="6.5" fill="#4f325c" /><circle cx="667" cy="392" r="2.8" fill="#ffffff" />
           </g>
-          <path d="M645 418 Q651 414 657 418" stroke="#8c5a64" stroke-width="2.2" stroke-linecap="round" fill="none" />
+          <path d="M645 417 Q651 424 657 417" stroke="#8c5a64" stroke-width="2.4" stroke-linecap="round" fill="none" />
           <path d="M598 398 Q592 356 626 340 Q652 328 680 342 Q710 358 704 398 L692 414 L682 384 L668 372 L654 396 L640 370 L624 390 L612 378 Z" fill="#ffb3c6" />
           <path d="M648 336 Q650 314 662 320 Q654 328 656 336 Z" fill="#ffb3c6" />
           <g stroke="#5e2740" stroke-width="2.5" stroke-linecap="round">
@@ -148,7 +156,10 @@
       <g id="fireflies"></g>
     </svg>
   </div>
-  <script>
+  <div class="msg-overlay">
+    Val၊ ကျွန်တော်နဲ့ တစ်နှစ်တာလုံး အတူကုန်ဆုံးခဲ့တဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ သက်မှူးပိုင်ရေ၊ ကျွန်တော်တို့ နောက်နှစ်ကိုလည်း အတူတူ ကုန်ဆုံးနိုင်မယ်လို့ ထင်ပါတယ်။ သက်ရဲ့ ဘဝမှာ အောင်မြင်မှုတွေလည်း ရပါစေ။ သက်ရဲ့ ကောင်းမွန်တဲ့ အရည်အချင်းတွေကို ဆက်လက်ထိန်းသိမ်းနိုင်ပါစေ။ အားမရှိတဲ့အချိန်တွေမှာလည်း အားမငယ်ပါနဲ့။ ကျွန်တော်တို့ ပိုင်ဆိုင်တာ present moment လေးတစ်ခုပဲ ရှိတာပါ။ အကောင်းအဆိုးတွေလည်း တစ်ချိန်မှာ ပြီးသွားမှာပါ။ ကျွန်တော့်ကို သစ္စာရှိပေးပါ၊ ကျွန်တော်လည်း ကတိပေးပါတယ်။
+  </div>
+    <script>
     const starsG = document.getElementById('stars');
     for (let i = 0; i < 65; i++) {
       const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
