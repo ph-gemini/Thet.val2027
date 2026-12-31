@@ -28,17 +28,17 @@
       padding: 13px 20px; border-radius: 18px;
       box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
     }
-    .msg-rainbow {
-      background: linear-gradient(90deg, #ff9bb3 0%, #ffd166 28%, #7df9ff 55%, #d6a4ff 80%, #ff85b3 100%);
+    .msg-trio {
+      background: linear-gradient(90deg, #ffd166 0%, #ff9bb3 52%, #fff5d6 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
       filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.72));
     }
     .hint-tag {
-      position: fixed; right: 16px; bottom: 14px; z-index: 4; pointer-events: none;
+      position: fixed; left: 16px; bottom: 14px; z-index: 4; pointer-events: none;
       font-size: clamp(0.72rem, 1.4vw, 0.86rem); letter-spacing: 0.5px;
-      color: rgba(255, 245, 214, 0.85);
-      background: rgba(12, 18, 38, 0.45);
-      border: 1px solid rgba(255, 226, 138, 0.28);
+      color: rgba(255, 245, 214, 0.88);
+      background: rgba(12, 18, 38, 0.48);
+      border: 1px solid rgba(255, 226, 138, 0.3);
       padding: 5px 12px; border-radius: 999px;
       backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
     }
@@ -70,6 +70,8 @@
     @keyframes catTail { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(14deg); } }
     .cat-body { animation: catBreathe 3.2s ease-in-out infinite; transform-origin: 765px 585px; }
     @keyframes catBreathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.04); } }
+    .squirrel-tail { animation: sqTail 2.4s ease-in-out infinite; transform-origin: 834px 594px; }
+    @keyframes sqTail { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(9deg); } }
     .heart1 { animation: floatUp 4s ease-in-out infinite; }
     .heart2 { animation: floatUp 4.8s ease-in-out 1.8s infinite; }
     @keyframes floatUp { 0% { opacity: 0; transform: translateY(10px) scale(0.75); } 30% { opacity: 0.9; } 75% { opacity: 0.6; } 100% { opacity: 0; transform: translateY(-48px) scale(1.1); } }
@@ -77,14 +79,14 @@
 </head>
 <body>
   <div class="msg-box">
-    <span class="msg-rainbow">
+    <span class="msg-trio">
       Val ♥️ ကျွန်တော်နဲ့ တစ်နှစ်တာလုံး အတူကုန်ဆုံးခဲ့တဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ သက်မှူးပိုင်ရေ ♥️ ကျွန်တော်တို့ နောက်နှစ်ကိုလည်း အတူတူ ကုန်ဆုံးနိုင်မယ်လို့ ထင်ပါတယ်။ သက်ရဲ့ ဘဝမှာ အောင်မြင်မှုတွေလည်း ရပါစေ။ သက်ရဲ့ ကောင်းမွန်တဲ့ အရည်အချင်းတွေကို ဆက်လက်ထိန်းသိမ်းနိုင်ပါစေ။ အားမရှိတဲ့အချိန်တွေမှာလည်း အားမငယ်ပါနဲ့။ ကျွန်တော်တို့ ပိုင်ဆိုင်တာ present moment လေးတစ်ခုပဲ ရှိတာပါ။ အကောင်းအဆိုးတွေလည်း တစ်ချိန်မှာ ပြီးသွားမှာပါ။ ကျွန်တော့်ကို သစ္စာရှိပေးပါ ♥️ ကျွန်တော်လည်း သစ္စာရှိပေးမယ်လို့ ကတိပေးပါတယ် ♥️
     </span>
   </div>
   <div class="hint-tag">press and hold for fireworks</div>
   <canvas id="fireworks"></canvas>
   <div class="scene-wrap">
-    <svg class="scene" viewBox="170 95 720 560" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+    <svg class="scene" viewBox="170 95 755 560" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff4cc" stop-opacity="0.55" /><stop offset="50%" stop-color="#f5c96b" stop-opacity="0.16" /><stop offset="100%" stop-color="#f5c96b" stop-opacity="0" /></radialGradient>
         <radialGradient id="lampLight" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffda85" stop-opacity="0.65" /><stop offset="60%" stop-color="#ffba5c" stop-opacity="0.18" /><stop offset="100%" stop-color="#ffba5c" stop-opacity="0" /></radialGradient>
@@ -182,6 +184,16 @@
           <circle cx="766" cy="561" r="2" fill="#ff9bb3" />
         </g>
       </g>
+      <g id="cute-squirrel">
+        <path class="squirrel-tail" d="M842 598 Q886 594 882 552 Q876 534 858 544 Q854 562 842 584 Z" fill="#a8643c" stroke="#f0c8a0" stroke-width="1.3" />
+        <ellipse cx="836" cy="596" rx="14" ry="12" fill="#8f512e" stroke="#f0c8a0" stroke-width="1.2" />
+        <ellipse cx="833" cy="598" rx="8" ry="8" fill="#f3d6b8" />
+        <circle cx="832" cy="576" r="11" fill="#8f512e" stroke="#f0c8a0" stroke-width="1.2" />
+        <ellipse cx="826" cy="566" rx="3.4" ry="6.2" transform="rotate(-14 826 566)" fill="#8f512e" />
+        <ellipse cx="838" cy="566" rx="3.4" ry="6.2" transform="rotate(14 838 566)" fill="#8f512e" />
+        <g class="blink"><circle cx="827" cy="576" r="2.2" fill="#18141a" /><circle cx="837" cy="576" r="2.2" fill="#18141a" /></g>
+        <circle cx="832" cy="580" r="1.4" fill="#ff9bb3" />
+      </g>
       <g id="fireflies"></g>
     </svg>
   </div>
@@ -189,7 +201,7 @@
     const starsG = document.getElementById('stars');
     for (let i = 0; i < 40; i++) {
       const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      c.setAttribute('cx', (Math.random() * 700 + 180).toFixed(1));
+      c.setAttribute('cx', (Math.random() * 720 + 180).toFixed(1));
       c.setAttribute('cy', (Math.random() * 340 + 110).toFixed(1));
       c.setAttribute('r', (Math.random() * 1.8 + 0.6).toFixed(1));
       c.setAttribute('opacity', (Math.random() * 0.7 + 0.2).toFixed(2));
@@ -198,7 +210,7 @@
     const ffG = document.getElementById('fireflies');
     for (let i = 0; i < 8; i++) {
       const f = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      f.setAttribute('cx', (Math.random() * 520 + 280).toFixed(1));
+      f.setAttribute('cx', (Math.random() * 540 + 280).toFixed(1));
       f.setAttribute('cy', (Math.random() * 220 + 380).toFixed(1));
       f.setAttribute('r', (Math.random() * 2.2 + 1.4).toFixed(1));
       f.setAttribute('fill', '#ffe28a'); f.setAttribute('class', 'firefly');
