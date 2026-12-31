@@ -15,7 +15,7 @@
     }
     #fireworks { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
     .scene-wrap { position: fixed; inset: 0; display: flex; align-items: flex-end; justify-content: center; z-index: 2; pointer-events: none; }
-    svg.scene { width: 100%; height: 100%; max-width: 1200px; display: block; }
+    svg.scene { width: 100%; height: 100%; max-width: 1400px; display: block; }
     .msg-box {
       position: fixed; left: 50%; top: 14px; transform: translateX(-50%);
       width: min(94vw, 880px); z-index: 4; pointer-events: none; text-align: center;
@@ -24,11 +24,11 @@
       line-height: 1.72; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.78);
       background: rgba(14, 20, 42, 0.36);
       border: 1px solid rgba(255, 232, 190, 0.28);
-      backdrop-filter: blur(9px); -webkit-backdrop-filter: blur(9px);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
       padding: 13px 20px; border-radius: 18px;
       box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
     }
-    .moon-glow { animation: moonPulse 6s ease-in-out infinite; transform-origin: 960px 140px; }
+    .moon-glow { animation: moonPulse 6s ease-in-out infinite; transform-origin: 840px 150px; }
     @keyframes moonPulse { 0%, 100% { opacity: 0.85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
     .lamp-glow { animation: lampPulse 4.5s ease-in-out infinite; }
     @keyframes lampPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.52; } }
@@ -63,11 +63,11 @@
 </head>
 <body>
   <div class="msg-box">
-    Val၊ ကျွန်တော်နဲ့ တစ်နှစ်တာလုံး အတူကုန်ဆုံးခဲ့တဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ သက်မှူးပိုင်ရေ၊ ကျွန်တော်တို့ နောက်နှစ်ကိုလည်း အတူတူ ကုန်ဆုံးနိုင်မယ်လို့ ထင်ပါတယ်။ သက်ရဲ့ ဘဝမှာ အောင်မြင်မှုတွေလည်း ရပါစေ။ သက်ရဲ့ ကောင်းမွန်တဲ့ အရည်အချင်းတွေကို ဆက်လက်ထိန်းသိမ်းနိုင်ပါစေ။ အားမရှိတဲ့အချိန်တွေမှာလည်း အားမငယ်ပါနဲ့။ ကျွန်တော်တို့ ပိုင်ဆိုင်တာ present moment လေးတစ်ခုပဲ ရှိတာပါ။ အကောင်းအဆိုးတွေလည်း တစ်ချိန်မှာ ပြီးသွားမှာပါ။ ကျွန်တော့်ကို သစ္စာရှိပေးပါ၊ ကျွန်တော်လည်း ကတိပေးပါတယ်။
+    Val ♥️ ကျွန်တော်နဲ့ တစ်နှစ်တာလုံး အတူကုန်ဆုံးခဲ့တဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ သက်မှူးပိုင်ရေ ♥️ ကျွန်တော်တို့ နောက်နှစ်ကိုလည်း အတူတူ ကုန်ဆုံးနိုင်မယ်လို့ ထင်ပါတယ်။ သက်ရဲ့ ဘဝမှာ အောင်မြင်မှုတွေလည်း ရပါစေ။ သက်ရဲ့ ကောင်းမွန်တဲ့ အရည်အချင်းတွေကို ဆက်လက်ထိန်းသိမ်းနိုင်ပါစေ။ အားမရှိတဲ့အချိန်တွေမှာလည်း အားမငယ်ပါနဲ့။ ကျွန်တော်တို့ ပိုင်ဆိုင်တာ present moment လေးတစ်ခုပဲ ရှိတာပါ။ အကောင်းအဆိုးတွေလည်း တစ်ချိန်မှာ ပြီးသွားမှာပါ။ ကျွန်တော့်ကို သစ္စာရှိပေးပါ ♥️ ကျွန်တော်လည်း ကတိပေးပါတယ် ♥️
   </div>
   <canvas id="fireworks"></canvas>
   <div class="scene-wrap">
-    <svg class="scene" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+    <svg class="scene" viewBox="170 95 720 560" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff4cc" stop-opacity="0.55" /><stop offset="50%" stop-color="#f5c96b" stop-opacity="0.16" /><stop offset="100%" stop-color="#f5c96b" stop-opacity="0" /></radialGradient>
         <radialGradient id="lampLight" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffda85" stop-opacity="0.65" /><stop offset="60%" stop-color="#ffba5c" stop-opacity="0.18" /><stop offset="100%" stop-color="#ffba5c" stop-opacity="0" /></radialGradient>
@@ -76,7 +76,7 @@
         <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0e1326" /><stop offset="100%" stop-color="#060812" /></linearGradient>
       </defs>
       <g id="stars" fill="#fff5d6"></g>
-      <g class="moon-glow"><circle cx="960" cy="140" r="145" fill="url(#moonGlow)" /><circle cx="960" cy="140" r="46" fill="#fff3c9" /><circle cx="978" cy="130" r="40" fill="#10152c" opacity="0.22" /></g>
+      <g class="moon-glow"><circle cx="840" cy="150" r="145" fill="url(#moonGlow)" /><circle cx="840" cy="150" r="46" fill="#fff3c9" /><circle cx="858" cy="140" r="40" fill="#10152c" opacity="0.22" /></g>
       <path d="M0 540 Q280 455 600 520 T1200 495 L1200 720 L0 720 Z" fill="url(#hillBack)" />
       <path d="M0 600 Q600 582 1200 600 L1200 720 L0 720 Z" fill="url(#groundGrad)" />
       <g id="lamp"><circle class="lamp-glow" cx="290" cy="245" r="150" fill="url(#lampLight)" /><rect x="284" y="255" width="12" height="352" rx="4" fill="#232b45" /><path d="M262 255 L318 255 L306 225 L274 225 Z" fill="#f7cb6a" /><path d="M270 225 Q290 205 310 225 Z" fill="#1b2138" /><rect x="268" y="600" width="44" height="12" rx="4" fill="#1a2036" /></g>
@@ -115,7 +115,7 @@
           <path d="M506 342 Q492 364 486 392 Q496 368 514 348 Z" fill="#eef1f8" />
         </g>
       </g>
-            <g class="girl-group">
+      <g class="girl-group">
         <path class="wing-l" d="M622 456 Q586 426 576 456 Q592 454 596 472 Q608 462 618 474 Z" fill="#2c0f1d" />
         <path class="wing-r" d="M678 456 Q714 426 724 456 Q708 454 704 472 Q692 462 682 474 Z" fill="#2c0f1d" />
         <rect x="630" y="534" width="18" height="64" rx="8" fill="#f9e2dc" /><rect x="658" y="534" width="18" height="64" rx="8" fill="#f2d6d0" />
@@ -167,69 +167,79 @@
   </div>
   <script>
     const starsG = document.getElementById('stars');
-    for (let i = 0; i < 65; i++) {
+    for (let i = 0; i < 40; i++) {
       const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      c.setAttribute('cx', (Math.random() * 1180 + 10).toFixed(1));
-      c.setAttribute('cy', (Math.random() * 440 + 10).toFixed(1));
-      c.setAttribute('r', (Math.random() * 2 + 0.6).toFixed(1));
+      c.setAttribute('cx', (Math.random() * 700 + 180).toFixed(1));
+      c.setAttribute('cy', (Math.random() * 340 + 110).toFixed(1));
+      c.setAttribute('r', (Math.random() * 1.8 + 0.6).toFixed(1));
       c.setAttribute('opacity', (Math.random() * 0.7 + 0.2).toFixed(2));
       starsG.appendChild(c);
     }
     const ffG = document.getElementById('fireflies');
-    for (let i = 0; i < 12; i++) {
+    for (let i = 0; i < 8; i++) {
       const f = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      f.setAttribute('cx', (Math.random() * 700 + 250).toFixed(1));
-      f.setAttribute('cy', (Math.random() * 260 + 360).toFixed(1));
-      f.setAttribute('r', (Math.random() * 2.5 + 1.5).toFixed(1));
+      f.setAttribute('cx', (Math.random() * 520 + 280).toFixed(1));
+      f.setAttribute('cy', (Math.random() * 220 + 380).toFixed(1));
+      f.setAttribute('r', (Math.random() * 2.2 + 1.4).toFixed(1));
       f.setAttribute('fill', '#ffe28a'); f.setAttribute('class', 'firefly');
       f.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
       f.style.animationDuration = (Math.random() * 3 + 4).toFixed(2) + 's';
       ffG.appendChild(f);
     }
     const canvas = document.getElementById('fireworks'), ctx = canvas.getContext('2d');
-    let particles = [], isTouching = false, lastTrail = 0;
+    let particles = [], isTouching = false, lastTrail = 0, dpr = 1;
+    const MAX_PARTICLES = 260;
     const colors = ['#fff9d6', '#ffd166', '#ff85b3', '#ff4d94', '#7df9ff', '#b5ff80', '#ffffff'];
-    function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      canvas.width = Math.floor(window.innerWidth * dpr);
+      canvas.height = Math.floor(window.innerHeight * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
     window.addEventListener('resize', resize); resize();
-    function burst(x, y, count = 52, power = 4.6) {
+    function pushParticle(p) {
+      if (particles.length >= MAX_PARTICLES) particles.shift();
+      particles.push(p);
+    }
+    function burst(x, y, count = 24, power = 4.2) {
       for (let i = 0; i < count; i++) {
-        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.15;
-        const speed = Math.random() * power + 1.4;
-        particles.push({ x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, alpha: 1, color: colors[Math.floor(Math.random() * colors.length)], size: Math.random() * 3 + 1.8 });
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+        const speed = Math.random() * power + 1.3;
+        pushParticle({ x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, alpha: 1, color: colors[Math.floor(Math.random() * colors.length)], size: Math.random() * 2.4 + 1.8 });
       }
     }
     function sparkTrail(x, y) {
-      for (let i = 0; i < 14; i++) {
-        const angle = Math.random() * Math.PI * 2, speed = Math.random() * 3.2 + 0.8;
-        particles.push({ x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, alpha: 1, color: colors[Math.floor(Math.random() * colors.length)], size: Math.random() * 3.2 + 2 });
+      for (let i = 0; i < 6; i++) {
+        const angle = Math.random() * Math.PI * 2, speed = Math.random() * 2.8 + 0.7;
+        pushParticle({ x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, alpha: 1, color: colors[Math.floor(Math.random() * colors.length)], size: Math.random() * 2.5 + 1.8 });
       }
     }
     function animate() {
+      const w = window.innerWidth, h = window.innerHeight;
       ctx.globalCompositeOperation = 'source-over';
-      ctx.fillStyle = 'rgba(6, 8, 18, 0.22)'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = 'rgba(6, 8, 18, 0.28)'; ctx.fillRect(0, 0, w, h);
       ctx.globalCompositeOperation = 'lighter';
-      particles = particles.filter(p => p.alpha > 0.02);
-      for (const p of particles) {
-        p.x += p.vx; p.y += p.vy; p.vy += 0.036; p.alpha -= 0.015;
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx; p.y += p.vy; p.vy += 0.04; p.alpha -= 0.024;
+        if (p.alpha <= 0.02) { particles.splice(i, 1); continue; }
         ctx.globalAlpha = p.alpha; ctx.fillStyle = p.color;
-        ctx.shadowBlur = 14; ctx.shadowColor = p.color;
         ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2); ctx.fill();
       }
-      ctx.shadowBlur = 0; ctx.globalAlpha = 1; requestAnimationFrame(animate);
+      ctx.globalAlpha = 1; requestAnimationFrame(animate);
     }
     animate();
-    setInterval(() => burst(Math.random() * (canvas.width * 0.75) + canvas.width * 0.12, Math.random() * (canvas.height * 0.36) + canvas.height * 0.1, 46, 4.2), 2500);
-    window.addEventListener('pointerdown', (e) => { isTouching = true; burst(e.clientX, e.clientY, 56, 4.8); });
+    setInterval(() => burst(Math.random() * (window.innerWidth * 0.7) + window.innerWidth * 0.15, Math.random() * (window.innerHeight * 0.34) + window.innerHeight * 0.1, 22, 3.8), 3800);
+    window.addEventListener('pointerdown', (e) => { isTouching = true; burst(e.clientX, e.clientY, 28, 4.4); });
     window.addEventListener('pointermove', (e) => {
       if (!isTouching) return;
       const now = performance.now();
-      if (now - lastTrail > 38) { sparkTrail(e.clientX, e.clientY); lastTrail = now; }
+      if (now - lastTrail > 65) { sparkTrail(e.clientX, e.clientY); lastTrail = now; }
     });
     window.addEventListener('pointerup', () => { isTouching = false; });
     window.addEventListener('pointercancel', () => { isTouching = false; });
-    setTimeout(() => burst(canvas.width * 0.35, canvas.height * 0.24), 350);
-    setTimeout(() => burst(canvas.width * 0.65, canvas.height * 0.2), 850);
+    setTimeout(() => burst(window.innerWidth * 0.35, window.innerHeight * 0.24, 20, 3.8), 350);
+    setTimeout(() => burst(window.innerWidth * 0.65, window.innerHeight * 0.2, 20, 3.8), 850);
   </script>
 </body>
 </html>
-
